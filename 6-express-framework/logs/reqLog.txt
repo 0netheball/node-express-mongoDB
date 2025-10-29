@@ -1,0 +1,8 @@
+20251014	12:59:13	af8mgqe4367	METHOD: GET	FROM: undefined	URL:/index
+20251014	12:59:13	af8mgqe4379	METHOD: GET	FROM: undefined	URL:/css/style.css
+20251014	13:00:01	af8mgqe549y	METHOD: GET	FROM: undefined	URL:/index
+20251014	13:00:01	af8mgqe54b9	METHOD: GET	FROM: undefined	URL:/css/style.css
+20251014	13:00:18	af8mgqe5hg4	METHOD: GET	FROM: undefined	URL:/images
+20251014	13:00:18	af8mgqe5hht	METHOD: GET	FROM: undefined	URL:/css/style.css
+20251014	13:30:15	zkmgqf7zpc	METHOD: GET	FROM: undefined	URL:/alex
+20251014	13:30:15	zkmgqf7zqw	METHOD: GET	FROM: undefined	URL:/css/style.css

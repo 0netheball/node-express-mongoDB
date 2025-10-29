@@ -1,0 +1,37 @@
+20251014	12:57:18	b7smgqe1m94	undefined: Not allowed by CORS
+20251016	10:43:24	4wcmgt454sd	undefined: Expected double-quoted property name in JSON at position 55 (line 4 column 1)
+20251016	10:43:49	4wcmgt45oeo	undefined: Expected double-quoted property name in JSON at position 65 (line 5 column 3)
+20251016	12:35:05	4wcmgt84r2w	undefined: Unexpected token ''', ..."astname": 'Corner'
+}" is not valid JSON
+20251017	10:33:37	wcmguj8el4	undefined: Cannot set properties of undefined (setting 'firstname')
+20251017	10:40:15	9usmgujgxw3	undefined: Cannot set headers after they are sent to the client
+20251017	10:41:23	9usmgujiebl	undefined: Expected double-quoted property name in JSON at position 13 (line 3 column 1)
+20251017	10:41:31	9usmgujik87	undefined: Expected double-quoted property name in JSON at position 13 (line 3 column 1)
+20251017	10:41:34	9usmgujim6m	undefined: Expected double-quoted property name in JSON at position 13 (line 3 column 1)
+20251020	09:48:36	1rcmgyry2lz	undefined: body is not defined
+20251020	09:48:42	1rcmgyry761	undefined: body is not defined
+20251020	09:50:17	1rcmgys084i	undefined: body is not defined
+20251020	09:50:43	4nkmgys0s3s	undefined: body is not defined
+20251020	11:43:44	6bsmgyw24m8	undefined: parseId is not defined
+20251020	11:44:04	6bsmgyw2jxj	undefined: parseId is not defined
+20251020	11:44:12	6bsmgyw2q4d	undefined: parseId is not defined
+20251020	11:44:53	6bsmgyw3m6i	undefined: parseId is not defined
+20251020	11:44:57	6bsmgyw3oso	undefined: parseId is not defined
+20251020	11:45:06	6bsmgyw3vsn	undefined: parseId is not defined
+20251020	11:45:17	6bsmgyw443e	undefined: parseId is not defined
+20251020	11:45:17	6bsmgyw44nu	undefined: parseId is not defined
+20251020	11:58:33	6qsmgywl6ik	undefined: parseId is not defined
+20251020	11:58:48	6qsmgywlih1	undefined: parseId is not defined
+20251020	11:58:52	6qsmgywll5d	undefined: parseId is not defined
+20251020	11:58:59	6qsmgywlqb0	undefined: parseId is not defined
+20251020	11:59:08	6qsmgywlxq6	undefined: parseId is not defined
+20251020	11:59:58	6b8mgywn07w	undefined: Cannot read properties of undefined (reading 'id')
+20251020	12:00:04	6b8mgywn567	undefined: Cannot read properties of undefined (reading 'id')
+20251020	12:00:50	38omgywo4iy	undefined: Cannot read properties of undefined (reading 'id')
+20251020	12:00:54	38omgywo7c9	undefined: Cannot read properties of undefined (reading 'id')
+20251020	12:01:06	38omgywogho	undefined: Expected double-quoted property name in JSON at position 13 (line 3 column 1)
+20251020	12:01:13	38omgywom3w	undefined: Expected double-quoted property name in JSON at position 15 (line 3 column 1)
+20251020	15:38:29	51gmgz4g0gv	undefined: Expected double-quoted property name in JSON at position 32 (line 3 column 1)
+20251020	15:38:48	8xcmgz4gf6n	undefined: Expected double-quoted property name in JSON at position 32 (line 3 column 1)
+20251020	15:39:04	8xcmgz4grds	undefined: Expected double-quoted property name in JSON at position 32 (line 3 column 1)
+20251021	16:01:43	3bomh0kpray	undefined: Cannot destructure property 'username' of 'req.body' as it is undefined.

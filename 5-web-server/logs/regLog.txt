@@ -1,0 +1,13 @@
+20251009	15:25:42	1ysmgje57x5	/html	GET
+20251009	15:25:43	1ysmgje57yr	/css/style.css	GET
+20251009	15:25:53	1ysmgje5gap	/index	GET
+20251009	15:25:53	1ysmgje5gd0	/css/style.css	GET
+20251009	15:29:42	1ysmgjeacqu	/new-page	GET
+20251009	15:29:42	1ysmgjeactn	/css/style.css	GET
+20251009	15:29:42	1ysmgjeacto	/img/img1.jpg	GET
+20251009	15:32:29	6ckmgjedxt3	/new-page	GET
+20251009	15:32:29	6ckmgjedxue	/css/style.css	GET
+20251009	15:32:29	6ckmgjedxuh	/img/img1.jpg	GET
+20251009	15:33:40	3cwmgjefgch	/new-page	GET
+20251009	15:33:40	3cwmgjefgfx	/css/style.css	GET
+20251009	15:33:40	3cwmgjefgfz	/img/img1.jpg	GET
